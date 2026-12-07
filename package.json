@@ -1,0 +1,21 @@
+{
+  "name": "pez-globo-party",
+  "version": "1.0.0",
+  "description": "Juego multijugador en línea: di respuestas raras y pasa el pez globo antes de que explote.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node pruebas/simulacion.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
